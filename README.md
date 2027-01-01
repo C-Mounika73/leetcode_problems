@@ -177,6 +177,7 @@ To stay consistent with coding practice, strengthen DSA concepts, and improve pr
 ## Binary Search
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0278-first-bad-version](https://github.com/C-Mounika73/leetcode_problems/tree/main/0278-first-bad-version/) | Easy |
 | [3116-kth-smallest-amount-with-single-denomination-combination](https://github.com/C-Mounika73/leetcode_problems/tree/main/3116-kth-smallest-amount-with-single-denomination-combination/) | Hard |
 ## Combinatorics
 | Problem Name | Difficulty |
@@ -264,4 +265,8 @@ To stay consistent with coding practice, strengthen DSA concepts, and improve pr
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/C-Mounika73/leetcode_problems/tree/main/1614-maximum-nesting-depth-of-the-parentheses/) | Easy |
+## Interactive
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0278-first-bad-version](https://github.com/C-Mounika73/leetcode_problems/tree/main/0278-first-bad-version/) | Easy |
 <!---LeetCode Topics End-->
